@@ -1,6 +1,6 @@
 /* Offline support. Network first (so updates show right away), cache as fallback
    (so the app still opens with no signal). Bump CACHE when you release changes. */
-var CACHE = "router-v0.2.0";
+var CACHE = "router-v0.3.1";
 var SHELL = ["./", "index.html", "manifest.json", "css/styles.css", "js/config.js", "js/app.js", "assets/brand/router-logo-96.png",
   "assets/icons/apple-touch-icon.png", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon.png"];
 
